@@ -1,0 +1,53 @@
+.header {
+  width: 100%;
+}
+
+.navbar {
+  display: none;
+}
+.hero-image {
+  min-height: 250px;
+}
+.hero-section {
+  position: static;
+}
+.hero-description {
+  width: 80%;
+  top: 300px;
+  left: 10%;
+  padding: 20px;
+}
+
+.article-detail a {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.blogs-section {
+  margin-top: 16rem;
+}
+
+.single-post {
+  flex-basis: 100%;
+}
+
+.footer {
+  margin-top: 40px;
+}
+.footer-wrapper {
+  max-width: 100%;
+  margin: none;
+  display: flex;
+  justify-content: center;
+}
+
+.footer-wrapper ul {
+  flex-direction: column;
+  row-gap: 20px;
+}
+
+.footer-wrapper ul li:nth-child(2) {
+  border: none;
+  margin: 0;
+  padding: 0;
+}
